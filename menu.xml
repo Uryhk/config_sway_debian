@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =============================================================================
+     VAULT-TEC MENU - Openbox Menu
+     Copiar a: ~/.config/openbox/menu.xml
+     ============================================================================= -->
+<openbox_menu xmlns="http://openbox.org/3.4/menu">
+
+  <menu id="root-menu" label="> VAULT-TEC OS v1.0 <">
+
+    <item label="> TERMINAL">
+      <action name="Execute"><command>xterm</command></action>
+    </item>
+
+    <item label="> LAUNCHER (Rofi)">
+      <action name="Execute"><command>rofi -show drun -prompt "> EJECUTAR: "</command></action>
+    </item>
+
+    <separator label="-- SISTEMA --"/>
+
+    <menu id="system-menu" label="> SISTEMA">
+      <item label="Gestor de archivos (Ranger)">
+        <action name="Execute"><command>xterm -e ranger</command></action>
+      </item>
+      <item label="Monitor del sistema">
+        <action name="Execute"><command>xterm -e htop</command></action>
+      </item>
+      <item label="Editor de texto">
+        <action name="Execute"><command>xterm -e nano</command></action>
+      </item>
+    </menu>
+
+    <separator label="-- ESCRITORIOS --"/>
+
+    <menu id="client-list-combined-menu" label="> VENTANAS ABIERTAS"/>
+
+    <separator label="-- OPENBOX --"/>
+
+    <item label="> RECARGAR CONFIG">
+      <action name="Reconfigure"/>
+    </item>
+
+    <item label="> CERRAR SESION">
+      <action name="Exit">
+        <prompt>yes</prompt>
+      </action>
+    </item>
+
+  </menu>
+
+</openbox_menu>

@@ -1,0 +1,106 @@
+# =============================================================================
+#  VAULT-TEC TASKBAR - Tint2 Configuration
+#  Fallout Green Phosphor Theme
+#  Copiar a: ~/.config/tint2/tint2rc
+# =============================================================================
+
+# Panel
+panel_items = TSC
+panel_size = 100% 28
+panel_margin = 0 0
+panel_padding = 4 2 4
+panel_background_id = 1
+wm_menu = 1
+panel_dock = 0
+panel_position = top center horizontal
+panel_layer = above
+panel_monitor = all
+autohide = 0
+
+# Fondo del panel
+rounded = 0
+border_width = 0
+background_color = #000000 100
+border_color = #39FF14 100
+
+# Taskbar
+taskbar_mode = multi_desktop
+taskbar_padding = 2 2 4
+taskbar_background_id = 0
+taskbar_active_background_id = 2
+taskbar_name = 1
+taskbar_hide_inactive_tasks = 0
+taskbar_hide_different_monitor = 0
+taskbar_always_show_all_desktop_tasks = 0
+taskbar_name_padding = 6 2
+taskbar_name_background_id = 0
+taskbar_name_active_background_id = 3
+taskbar_name_font = Terminus Bold 9
+taskbar_name_font_color = #003300 100
+taskbar_name_active_font_color = #39FF14 100
+taskbar_sort_order = none
+task_align = left
+
+# Tareas
+task_text = 1
+task_icon = 0
+task_centered = 0
+task_maximum_size = 180 28
+task_padding = 4 2 4
+task_font = Terminus 9
+task_font_color = #003300 100
+task_active_font_color = #39FF14 100
+task_urgent_font_color = #FF0000 100
+task_background_id = 0
+task_active_background_id = 2
+task_urgent_background_id = 4
+task_iconified_background_id = 0
+
+# Systray
+systray_padding = 4 4 4
+systray_background_id = 0
+systray_sort = ascending
+systray_icon_size = 16
+systray_icon_asb = 100 0 0
+systray_monitor = primary
+
+# Reloj estilo Vault-Tec
+time1_format = > %Y.%m.%d  //  %H:%M:%S <
+time1_font = Terminus Bold 9
+time1_timezone =
+time2_format =
+clock_font_color = #39FF14 100
+clock_padding = 8 2
+clock_background_id = 0
+clock_tooltip =
+
+# Fondos
+# ID 1 - Panel principal
+rounded = 0
+border_width = 0
+background_color = #000000 100
+border_color = #39FF14 0
+
+# ID 2 - Tarea activa
+rounded = 0
+border_width = 1
+background_color = #003300 100
+border_color = #39FF14 100
+
+# ID 3 - Escritorio activo
+rounded = 0
+border_width = 1
+background_color = #000000 100
+border_color = #39FF14 100
+
+# ID 4 - Tarea urgente
+rounded = 0
+border_width = 1
+background_color = #000000 100
+border_color = #FF0000 100
+
+# Mouse
+mouse_middle = none
+mouse_right = none
+mouse_scroll_up = toggle_minimized
+mouse_scroll_down = iconify

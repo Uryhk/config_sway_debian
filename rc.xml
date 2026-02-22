@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =============================================================================
+     VAULT-TEC UNIFIED OPERATING SYSTEM
+     Openbox Configuration - Fallout Green Phosphor Theme
+     Copiar a: ~/.config/openbox/rc.xml
+     ============================================================================= -->
+<openbox_config xmlns="http://openbox.org/3.4/rc"
+                xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <resistance>
+    <strength>10</strength>
+    <screen_edge_strength>20</screen_edge_strength>
+  </resistance>
+
+  <focus>
+    <focusNew>yes</focusNew>
+    <followMouse>no</followMouse>
+    <focusLast>yes</focusLast>
+    <underMouse>no</underMouse>
+    <focusDelay>200</focusDelay>
+    <raiseOnFocus>no</raiseOnFocus>
+  </focus>
+
+  <placement>
+    <policy>Smart</policy>
+    <center>yes</center>
+    <monitor>Primary</monitor>
+    <primaryMonitor>1</primaryMonitor>
+  </placement>
+
+  <!-- =========================================================
+       TEMA - Verde Fósforo Fallout
+       ========================================================= -->
+  <theme>
+    <name>Fallout-Phosphor</name>
+    <titleLayout>NLIMC</titleLayout>
+    <keepBorder>yes</keepBorder>
+    <animateIconify>no</animateIconify>
+    <font place="ActiveWindow">
+      <name>Terminus</name>
+      <size>10</size>
+      <weight>Bold</weight>
+      <slant>Normal</slant>
+    </font>
+    <font place="InactiveWindow">
+      <name>Terminus</name>
+      <size>10</size>
+      <weight>Normal</weight>
+      <slant>Normal</slant>
+    </font>
+    <font place="MenuHeader">
+      <name>Terminus</name>
+      <size>10</size>
+      <weight>Bold</weight>
+      <slant>Normal</slant>
+    </font>
+    <font place="MenuItem">
+      <name>Terminus</name>
+      <size>10</size>
+      <weight>Normal</weight>
+      <slant>Normal</slant>
+    </font>
+    <font place="OSD">
+      <name>Terminus</name>
+      <size>12</size>
+      <weight>Bold</weight>
+      <slant>Normal</slant>
+    </font>
+  </theme>
+
+  <!-- =========================================================
+       ESCRITORIOS
+       ========================================================= -->
+  <desktops>
+    <number>5</number>
+    <firstdesk>1</firstdesk>
+    <names>
+      <name>TERMINAL</name>
+      <name>WEB</name>
+      <name>ARCHIVOS</name>
+      <name>MUSICA</name>
+      <name>MISC</name>
+    </names>
+    <popupTime>875</popupTime>
+  </desktops>
+
+  <resize>
+    <drawContents>yes</drawContents>
+    <popupShow>Nonpixel</popupShow>
+    <popupPosition>Center</popupPosition>
+    <popupFixedPosition>
+      <x>10</x>
+      <y>10</y>
+    </popupFixedPosition>
+  </resize>
+
+  <!-- =========================================================
+       MARGINS
+       ========================================================= -->
+  <margins>
+    <top>30</top>
+    <bottom>0</bottom>
+    <left>0</left>
+    <right>0</right>
+  </margins>
+
+  <!-- =========================================================
+       ATAJOS DE TECLADO
+       ========================================================= -->
+  <keyboard>
+    <chainQuitKey>C-g</chainQuitKey>
+
+    <!-- Terminal -->
+    <keybind key="Super_L-Return">
+      <action name="Execute">
+        <command>xterm</command>
+      </action>
+    </keybind>
+
+    <!-- Launcher Rofi -->
+    <keybind key="Super_L-d">
+      <action name="Execute">
+        <command>rofi -show drun -prompt "> EJECUTAR: "</command>
+      </action>
+    </keybind>
+
+    <!-- Cerrar ventana -->
+    <keybind key="Super_L-shift-q">
+      <action name="Close"/>
+    </keybind>
+
+    <!-- Maximizar -->
+    <keybind key="Super_L-f">
+      <action name="Maximize"/>
+    </keybind>
+
+    <!-- Minimizar -->
+    <keybind key="Super_L-m">
+      <action name="Iconify"/>
+    </keybind>
+
+    <!-- Recargar Openbox -->
+    <keybind key="Super_L-shift-r">
+      <action name="Reconfigure"/>
+    </keybind>
+
+    <!-- Salir -->
+    <keybind key="Super_L-shift-e">
+      <action name="Exit">
+        <prompt>yes</prompt>
+      </action>
+    </keybind>
+
+    <!-- Captura de pantalla -->
+    <keybind key="Print">
+      <action name="Execute">
+        <command>scrot ~/screenshot-%Y%m%d-%H%M%S.png</command>
+      </action>
+    </keybind>
+
+    <!-- Mover foco entre ventanas -->
+    <keybind key="Super_L-Left">
+      <action name="DirectionalFocusWest"/>
+    </keybind>
+    <keybind key="Super_L-Right">
+      <action name="DirectionalFocusEast"/>
+    </keybind>
+    <keybind key="Super_L-Up">
+      <action name="DirectionalFocusNorth"/>
+    </keybind>
+    <keybind key="Super_L-Down">
+      <action name="DirectionalFocusSouth"/>
+    </keybind>
+
+    <!-- Mover ventanas -->
+    <keybind key="Super_L-shift-Left">
+      <action name="MoveResizeTo">
+        <x>0</x>
+        <y>30</y>
+        <width>50%</width>
+        <height>100%</height>
+      </action>
+    </keybind>
+    <keybind key="Super_L-shift-Right">
+      <action name="MoveResizeTo">
+        <x>50%</x>
+        <y>30</y>
+        <width>50%</width>
+        <height>100%</height>
+      </action>
+    </keybind>
+    <keybind key="Super_L-shift-Up">
+      <action name="MoveResizeTo">
+        <x>0</x>
+        <y>30</y>
+        <width>100%</width>
+        <height>50%</height>
+      </action>
+    </keybind>
+    <keybind key="Super_L-shift-Down">
+      <action name="MoveResizeTo">
+        <x>0</x>
+        <y>50%</y>
+        <width>100%</width>
+        <height>50%</height>
+      </action>
+    </keybind>
+
+    <!-- Cambiar escritorios -->
+    <keybind key="Super_L-1">
+      <action name="GoToDesktop"><to>1</to></action>
+    </keybind>
+    <keybind key="Super_L-2">
+      <action name="GoToDesktop"><to>2</to></action>
+    </keybind>
+    <keybind key="Super_L-3">
+      <action name="GoToDesktop"><to>3</to></action>
+    </keybind>
+    <keybind key="Super_L-4">
+      <action name="GoToDesktop"><to>4</to></action>
+    </keybind>
+    <keybind key="Super_L-5">
+      <action name="GoToDesktop"><to>5</to></action>
+    </keybind>
+
+    <!-- Mover ventana a escritorio -->
+    <keybind key="Super_L-shift-1">
+      <action name="SendToDesktop"><to>1</to></action>
+    </keybind>
+    <keybind key="Super_L-shift-2">
+      <action name="SendToDesktop"><to>2</to></action>
+    </keybind>
+    <keybind key="Super_L-shift-3">
+      <action name="SendToDesktop"><to>3</to></action>
+    </keybind>
+    <keybind key="Super_L-shift-4">
+      <action name="SendToDesktop"><to>4</to></action>
+    </keybind>
+    <keybind key="Super_L-shift-5">
+      <action name="SendToDesktop"><to>5</to></action>
+    </keybind>
+
+    <!-- Volumen -->
+    <keybind key="XF86AudioRaiseVolume">
+      <action name="Execute">
+        <command>pactl set-sink-volume @DEFAULT_SINK@ +5%</command>
+      </action>
+    </keybind>
+    <keybind key="XF86AudioLowerVolume">
+      <action name="Execute">
+        <command>pactl set-sink-volume @DEFAULT_SINK@ -5%</command>
+      </action>
+    </keybind>
+    <keybind key="XF86AudioMute">
+      <action name="Execute">
+        <command>pactl set-sink-mute @DEFAULT_SINK@ toggle</command>
+      </action>
+    </keybind>
+
+    <!-- Alt+Tab -->
+    <keybind key="A-Tab">
+      <action name="NextWindow">
+        <finalactions>
+          <action name="Focus"/>
+          <action name="Raise"/>
+          <action name="Unshade"/>
+        </finalactions>
+      </action>
+    </keybind>
+    <keybind key="A-shift-Tab">
+      <action name="PreviousWindow">
+        <finalactions>
+          <action name="Focus"/>
+          <action name="Raise"/>
+          <action name="Unshade"/>
+        </finalactions>
+      </action>
+    </keybind>
+  </keyboard>
+
+  <!-- =========================================================
+       MOUSE
+       ========================================================= -->
+  <mouse>
+    <dragThreshold>8</dragThreshold>
+    <doubleClickTime>200</doubleClickTime>
+    <screenEdgeWarpTime>400</screenEdgeWarpTime>
+    <screenEdgeWarpMouse>false</screenEdgeWarpMouse>
+
+    <context name="Frame">
+      <mousebind button="A-Left" action="Press">
+        <action name="Focus"/>
+        <action name="Raise"/>
+        <action name="Move"/>
+      </mousebind>
+      <mousebind button="A-Right" action="Press">
+        <action name="Focus"/>
+        <action name="Raise"/>
+        <action name="Resize"/>
+      </mousebind>
+    </context>
+
+    <context name="Titlebar">
+      <mousebind button="Left" action="Drag">
+        <action name="Move"/>
+      </mousebind>
+      <mousebind button="Left" action="DoubleClick">
+        <action name="Maximize"/>
+      </mousebind>
+      <mousebind button="Right" action="Press">
+        <action name="Focus"/>
+        <action name="Raise"/>
+        <action name="ShowMenu"><menu>client-menu</menu></action>
+      </mousebind>
+    </context>
+
+    <context name="Desktop">
+      <mousebind button="Right" action="Press">
+        <action name="ShowMenu"><menu>root-menu</menu></action>
+      </mousebind>
+      <mousebind button="Middle" action="Press">
+        <action name="ShowMenu"><menu>client-list-combined-menu</menu></action>
+      </mousebind>
+    </context>
+  </mouse>
+
+  <!-- =========================================================
+       MENÚ
+       ========================================================= -->
+  <menu>
+    <file>menu.xml</file>
+    <hideDelay>200</hideDelay>
+    <middle>no</middle>
+    <submenuShowDelay>100</submenuShowDelay>
+    <submenuHideDelay>400</submenuHideDelay>
+    <applicationIcons>no</applicationIcons>
+    <manageDesktops>yes</manageDesktops>
+  </menu>
+
+  <applications>
+    <!-- Ventanas flotantes por defecto -->
+    <application type="dialog">
+      <decor>yes</decor>
+      <focus>yes</focus>
+    </application>
+  </applications>
+
+</openbox_config>

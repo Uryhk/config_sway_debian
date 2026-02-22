@@ -1,0 +1,90 @@
+/* =============================================================================
+   VAULT-TEC LAUNCHER - Rofi Theme
+   Fallout Green Phosphor
+   Copiar a: ~/.config/rofi/fallout.rasi
+   ============================================================================= */
+
+* {
+    bg:        #000000;
+    fg:        #39FF14;
+    accent:    #39FF14;
+    dim:       #003300;
+    urgent:    #FF0000;
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "Terminus Bold 12";
+}
+
+window {
+    background-color: @bg;
+    border:           2px solid;
+    border-color:     @accent;
+    border-radius:    0;
+    width:            500px;
+    padding:          0;
+}
+
+mainbox {
+    background-color: @bg;
+    padding:          8px;
+    spacing:          4px;
+}
+
+inputbar {
+    background-color: @bg;
+    border:           1px solid;
+    border-color:     @accent;
+    padding:          6px 8px;
+    spacing:          0;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    background-color: @bg;
+    text-color:       @accent;
+    padding:          0 4px 0 0;
+}
+
+entry {
+    background-color: @bg;
+    text-color:       @fg;
+    cursor:           text;
+    placeholder:      "";
+    placeholder-color:@dim;
+}
+
+listview {
+    background-color: @bg;
+    border:           1px solid;
+    border-color:     @dim;
+    margin:           4px 0 0 0;
+    padding:          4px;
+    spacing:          2px;
+    lines:            8;
+}
+
+element {
+    background-color: @bg;
+    text-color:       @fg;
+    padding:          5px 8px;
+    border-radius:    0;
+    border:           0px solid;
+    border-left:      2px solid;
+    border-color:     transparent;
+}
+
+element selected {
+    background-color: @dim;
+    text-color:       @accent;
+    border-color:     @accent;
+}
+
+element urgent {
+    text-color: @urgent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+}
