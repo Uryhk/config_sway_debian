@@ -1,0 +1,71 @@
+/* =============================================================================
+   VAULT-TEC LAUNCHER - Wofi Style
+   Fallout Green Phosphor Theme
+   Copiar a: ~/.config/wofi/style.css
+   ============================================================================= */
+
+* {
+    font-family: Terminus, monospace;
+    font-size: 14px;
+}
+
+window {
+    background-color: #000000;
+    border: 2px solid #39FF14;
+    color: #39FF14;
+}
+
+#outer-box {
+    background-color: #000000;
+    padding: 4px;
+}
+
+#input {
+    background-color: #000000;
+    color: #39FF14;
+    border: 1px solid #39FF14;
+    border-radius: 0;
+    margin: 6px;
+    padding: 6px 8px;
+    outline: none;
+    caret-color: #39FF14;
+}
+
+#input:focus {
+    border-color: #39FF14;
+    box-shadow: 0 0 4px #39FF14;
+}
+
+#scroll {
+    margin: 0 6px 6px 6px;
+}
+
+#inner-box {
+    background-color: #000000;
+}
+
+#entry {
+    padding: 5px 10px;
+    color: #39FF14;
+    background-color: #000000;
+    border-radius: 0;
+    border-left: 2px solid transparent;
+}
+
+#entry:selected {
+    background-color: #003300;
+    color: #39FF14;
+    border-left: 2px solid #39FF14;
+}
+
+#text {
+    color: #39FF14;
+}
+
+#text:selected {
+    color: #39FF14;
+}
+
+#img {
+    padding-right: 6px;
+}
